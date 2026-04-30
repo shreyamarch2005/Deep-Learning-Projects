@@ -10,7 +10,7 @@ from utils.predict import predict
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 # load checkpoint
-checkpoint = torch.load("model/cat_model.pth", map_location=device)
+checkpoint = torch.load("Cat_Breed_Classifier/model/cat_model.pth", map_location=device)
 classes = checkpoint["classes"]
 
 model = get_model(len(classes))
